@@ -1,1 +1,1 @@
-# Pardohti-hizmatrasonii-komunali
+# Pardohti-hizmathoi-komunali
